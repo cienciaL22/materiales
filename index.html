@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poliméricos - Ingeniería 2026</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #d35400;
+            --bg: #f4f4f9;
+            --white: #ffffff;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .student-header {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+            border: 1px solid #ddd;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .material-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .material-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-top: 5px solid var(--primary);
+        }
+
+        .material-card h2 {
+            margin-top: 0;
+            color: var(--primary);
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 0.9rem;
+        }
+
+        .label { color: #666; font-weight: 600; }
+
+        .thank-you-section {
+            margin-top: 4rem;
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .img-placeholder {
+            flex: 1 1 350px;
+            background: #2c3e50 url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1000&auto=format&fit=crop') no-repeat center/cover;
+            min-height: 300px;
+        }
+
+        .thank-you-text {
+            flex: 1 1 350px;
+            padding: 2.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            color: #888;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 600px) {
+            .student-header { flex-direction: column; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>POLIMÉRICOS</h1>
+    <p>Documentación Técnica</p>
+</header>
+
+<div class="container">
+    <div class="student-header">
+        <div>Vanessa Pidiache & Dennis Manjarres</div>
+        <div>Ing. Industrial</div>
+
+    </div>
+
+    <div class="material-grid">
+        <div class="material-card">
+            <h2>Poliamida 6 (PA6) Fibras textiles</h2>
+            <p>La PA 6 se obtiene mediante la polimerización por apertura de anillo de la caprolactama. Es el estándar en la industria textil debido a su balance entre costo y rendimiento.</p>
+            <p>Alta Elasticidad: Excelente recuperación elástica, lo que evita la deformación permanente del tejido.
+</p>
+            <p>Afinidad Térmica: Punto de fusión de aproximadamente 220°C, facilitando procesos de teñido profundo.
+</p>
+            <p>Resistencia a la Abrasión: Superior a las fibras naturales y a la mayoría de los poliésteres.
+</p>
+           
+           
+            <div class="data-row"><span class="label">Origen</span>Caprolactama</div>
+            <div class="data-row"><span class="label">Punto de Fusión</span>220°C</div>
+            <div class="data-row"><span class="label">Característica Principal</span>Tenacidad / Tintura</div>
+            <div class="data-row"><span class="label">Aplicación Típica</span>Tenacidad / Tintura </div> 
+            <img src="1776566017621.png" width="100%">
+            <p>​Esta imagen macroscópica muestra la textura de un tejido técnico deportivo de alto rendimiento fabricado con fibras de Poliamida 6. Se aprecia la estructura del tejido de punto, diseñada para la elasticidad y la gestión de la humedad. El acabado ligeramente brillante es característico de la PA6, y el entorno de un gimnasio moderno subraya su aplicación en ropa deportiva que requiere durabilidad y confort.
+</p>
+        </div>
+
+        <div class="material-card">
+            <h2> Poliamida 66 Engranajes plásticos</h2>
+            <p>Fabricada a partir de la condensación de hexametilendiamina y ácido adípico. Es la variante de "alto rendimiento" para ingeniería mecánica.</p>
+            <p>Estabilidad Térmica: Punto de fusión más elevado (265°C), ideal para fricción constante.</p>
+            <p>Rigidez y Dureza: Mayor cristalinidad, lo que se traduce en una excelente resistencia a la fatiga mecánica.</p>
+            <p>Bajo Coeficiente de Fricción: Permite el funcionamiento de piezas móviles con lubricación mínima o nula.</p>
+           
+            <div class="data-row"><span class="label">Origen</span>Adípico/Diamina</div>
+            <div class="data-row"><span class="label">Punto de Fusión</span>265°C</div>
+            <div class="data-row"><span class="label">Característica Principal</span>Rigidez Térmica</div>
+            <div class="data-row"><span class="label">Aplicación Típica</span>Engranajes / Motores</div>  
+            <img src="1776566026667.png" width="100%">
+            <p>​Para ilustrar la aplicación de la Poliamida 66, la imagen se centra en un componente mecánico de precisión. Vemos un primer plano de un conjunto de engranajes de color gris oscuro, moldeados por inyección con PA66 estabilizada térmicamente. Su superficie lisa pero mate denota la rigidez y resistencia al desgaste necesarias para la transmisión de potencia en componentes de automoción o maquinaria industrial, operando sin necesidad de lubricación externa.
+</p>           
+        </div>
+
+        <div class="material-card">
+            <h2>Poliamida 11 Recubrimientos</h2>
+            <p>Conocida como "Nylon Rilsan", es un biopolímero derivado del aceite de ricino (fuente renovable). Es la opción premium para protección de superficies.</p>
+            <p>Resistencia Química: Excepcional ante hidrocarburos, aceites y soluciones salinas.</p>
+            <p>Resistencia al Impacto: Alta tenacidad incluso a temperaturas bajo cero (hasta -40°C).
+</p>
+            <p>Baja Absorción de Humedad: A diferencia de la PA 6, no se hincha ni pierde propiedades en ambientes húmedos.</p>
+           
+            <div class="data-row"><span class="label">Origen</span>Ricino (Bio)</div>
+            <div class="data-row"><span class="label">Punto de Fusión</span>186°C</div>
+            <div class="data-row"><span class="label">Característica Principal</span>Resistencia Química</div>
+            <div class="data-row"><span class="label">Aplicación Típica</span>Recubrimiento técnico</div>
+            <img src="1776566037054.png" width="100%">
+            <p>Aquí se muestra la función protectora de la Poliamida 11 de origen bio. La imagen presenta una vista macroscópica de una brida de acero industrial parcialmente recubierta con una capa densa y lisa de PA11 de color negro satinado. El recubrimiento protege el metal contra la corrosión química y mecánica en un entorno agresivo de procesamiento químico que se intuye en el fondo, demostrando su excelente adherencia y resistencia.</p>
+        </div>
+
+        <div class="material-card">
+            <h2> Poliamida 12 Tubos flexibles</h2>
+            <p>Se obtiene de la polimerización del laurolactama. Es el material de elección para sistemas de conducción de fluidos críticos.
+</p>
+            <p>Flexibilidad Superior: Permite radios de curvatura cerrados sin agrietamiento (stress cracking).
+</p>
+            <p>Estabilidad Dimensional: Es la poliamida con menor absorción de agua del mercado.</p>
+            <p>Resistencia a la Presión: Soporta altas presiones de estallido en relación con su espesor de pared.
+</p>
+           
+            <div class="data-row"><span class="label">Origen</span>Laurolactama</div>
+            <div class="data-row"><span class="label">Punto de Fusión</span>178°C</div>
+            <div class="data-row"><span class="label">Característica Principal</span>Flexibilidad / Estabilidad</div>
+            <div class="data-row"><span class="label">Aplicación Típica</span>Tubos de aire/gas</div>
+            <img src="1776566045813.png" width="100%">
+            <p>esta imagen destaca la flexibilidad y resistencia química de la Poliamida 12. Muestra un primer plano de un haz de tubos neumáticos extrusionados de PA12 de color negro, curvados en un radio estrecho sin colapsar. Los tubos están conectados a un colector neumático en un entorno de automatización industrial, ilustrando su uso crítico en líneas de aire comprimido o fluidos donde se requiere flexibilidad y fiabilidad a largo plazo.
+</p>
+        </div>
+    </div>
+</div>
+
+<header>
+    <h1>CERÁMICOS</h1>
+    <p>Documentación Técnica</p>
+</header>
+
+<div class="container">
+    <div class="student-header">
+        <div>Vanessa Pidiache & Dennis Manjarres</div>
+        <div>Ing. Industrial</div>
+
+    </div>
+
+    <div class="material-grid">
+        <div class="material-card">
+            <h2>Magnesia (MgO) Hornos Metalúrgicos</h2>
+            <p>La magnesia (óxido de magnesio) es el material refractario básico por excelencia en la industria pesada.
+</p>
+            <p>Fundamento Técnico: Posee un punto de fusión extremadamente alto (aprox. 2852°C). Su carácter químico básico la hace indispensable en procesos donde las escorias también son básicas.
+ </p>
+            <p>Resistencia Química: Excelente estabilidad frente al ataque de escorias ricas en hierro y cal.</p>
+            <p>Inercia Térmica: Alta capacidad para retener calor, optimizando la eficiencia energética del horno.
+</p>        
+            <p>Aplicación: Revestimiento interno de convertidores de acero (procesos LD), hornos de arco eléctrico y fundiciones de metales no ferrosos.
+</p>
+            <div class="data-row"><span class="label">Clasificación:</span> Refractario Básico </div>
+            <div class="data-row"><span class="label">Propiedad destacada:</span> Resistencia a escorias</div>
+            <div class="data-row"><span class="label">Rango de Temperatura:</span> < 2800°C </div>
+            
+            <img src="1776559166981.png" width="100%">
+            <p>​Esta imagen muestra el interior de un horno de arco eléctrico en pleno funcionamiento. Se puede ver el revestimiento refractario de ladrillos de Magnesia (de color beige-marrón en la pared) soportando el intenso calor y el contacto con el metal fundido al rojo vivo y la escoria, demostrando su altísima resistencia térmica. </p>
+        </div>
+
+        <div class="material-card">
+            <h2> Espinela (MgAl₂O₄) Recubrimientos Resistentes al Calor</h2>
+            <p>La espinela de magnesio y aluminio es un compuesto cerámico avanzado que combina las mejores propiedades de la magnesia y la alúmina.</p>
+            <p>Fundamento Técnico: Destaca por su alta resistencia al choque térmico, lo que significa que no se fractura ante cambios bruscos de temperatura.</p>
+            <p>Dureza Elevada: Gran resistencia al desgaste erosivo provocado por gases a alta velocidad.
+</p>
+            <p>Baja Reactividad: Muy estable ante la corrosión por gases ácidos y ambientes reductores.
+</p>
+            <p>Aplicación: Recubrimientos para zonas de transición en hornos cementeros, componentes de turbinas de gas y escudos térmicos aeroespaciales.</p>
+            
+            <div class="data-row"><span class="label">Clasificación:</span>Óxido Complejo </div>
+            <div class="data-row"><span class="label">Propiedad destacada:</span>Resistencia al choque térmico</div>
+            <div class="data-row"><span class="label">Rango de Temperatura:</span>< 2100°C</div>
+            
+            <img src="1776559178573.png" width="100%">
+            <p>​Recubrimiento Protector Aeroespacial
+​En esta imagen, un panel metálico de ingeniería aeroespacial está protegido por una capa densa y lisa de Espinela sintetizada. La sección superior del panel está sometida a un calor extremo (brillo naranja), mientras que la zona inferior, protegida por el recubrimiento de Espinela, permanece estructuralmente intacta, ilustrando su función como barrera térmica avanzada.
+</p> 
+        </div> 
+
+        <div class="material-card">
+            <h2> Sílice fundida (SiO₂) Lámparas Especiales</h2>
+            <p>A diferencia del vidrio común, la sílice fundida es dióxido de silicio en estado vítreo de alta pureza, fabricado mediante la fusión de arena de cuarzo.</p>
+            <p>Fundamento Técnico: Su coeficiente de expansión térmica es prácticamente nulo (5.5 x 10-7 /°C), lo que le permite ser sumergida en agua helada estando al rojo vivo sin romperse.</p>
+            <p>Transmisión Óptica: Excelente transparencia en el espectro ultravioleta (UV), donde el vidrio normal es opaco.</p>
+            <p>Resistencia Térmica: Soporta temperaturas de operación continua de hasta 1000°C.</p>
+            <p>Aplicación: Ampollas para lámparas halógenas, lámparas de desinfección UV, ventanas de hornos de alta temperatura y espejos para telescopios</p>
+            
+            <div class="data-row"><span class="label">Clasificación:</span>Vidrio Técnico</div>
+            <div class="data-row"><span class="label">Propiedad destacada:</span>Transmisión UV / Expansión nula</div>
+            <div class="data-row"><span class="label">Rango de Temperatura:</span>< 1100°C</div>
+            <img src="1776559188688.png" width="100%">
+            <p>​Aquí vemos una lámpara de desinfección ultravioleta (UV) industrial en funcionamiento dentro de un entorno de laboratorio esterilizado. El tubo transparente que contiene el arco de plasma brillante es de Sílice Fundida. Su excepcional pureza óptica permite que la radiación UV pase sin obstáculos, soportando al mismo tiempo la alta temperatura del plasma sin deformarse. </p>
+        </div>
+
+        <div class="material-card">
+            <h2>Titanato de plomo (PbTiO₃) Encendedores Piezoeléctricos</h2>
+            <p>Es un material cerámico ferroeléctrico con una estructura cristalina tipo perovskita, fundamental para la conversión de energía mecánica en eléctrica.
+</p>
+            <p>Fundamento Técnico: Basado en el efecto piezoeléctrico. Al aplicar una presión mecánica sobre el cristal, se genera una diferencia de potencial (voltaje) suficiente para crear una chispa.
+</p>
+            <p>Alta Constante Piezoeléctrica: Genera altos voltajes con deformaciones mínimas.</p>
+            <p>Temperatura de Curie Elevada: Mantiene sus propiedades eléctricas incluso en condiciones de calor intenso sin despolarizarse.
+</p>
+            <p>Aplicación: Elementos de ignición en encendedores de cocina, calentadores de gas, sensores de impacto y transductores ultrasónicos.</p>
+            
+            <div class="data-row"><span class="label">Clasificación:</span>Electro-cerámica</div>
+            <div class="data-row"><span class="label">Propiedad destacada:</span>Piezoelectricidad</div>
+            <div class="data-row"><span class="label">Rango de Temperatura:</span>< 490°C (Curie)</div>
+            <img src="1776559199398.png" width="100%">
+            <p>​Esta imagen macroscópica de primer plano muestra el mecanismo interno de un encendedor piezoeléctrico industrial. El pequeño bloque cilíndrico de cerámica de color gris oscuro es el Titanato de Plomo. La imagen captura el momento exacto en que un martillo metálico golpea la cerámica, provocando que la tensión mecánica genere una chispa eléctrica azul brillante que salta entre los electrodos, activando el flujo de gas.
+</p>
+        </div>
+    </div>
+</div>
+
+  
+  
+<footer>
+ &copy; 2026 - UNIREMINGTON YOPAL
+</footer>
+
+</body>
+</html>
